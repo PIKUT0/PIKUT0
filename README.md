@@ -12,20 +12,11 @@
           <td align="center"><b>Python</b> 🐍</td>
           <td align="center"><b>C</b> 😇</td>
           <td align="center"><b>C++</b> ⚙️</td>
-          <td align="center"><b>Rust</b> 🦀</td>
-          <td align="center"><b>Shell</b> ☕</td>
-        </tr>
-        <tr>
-          <td align="center">HTML 📔</td>
-          <td align="center">CSS 🖌️</td>
-          <td align="center">JavaScript 🔧</td>
-          <td align="center">SQL 💻</td>
           <td align="center"><a href="https://github.com/PIKUT0/Drone-on-Arduino-Nano">Arduino 🛹</a></td>
         </tr>
         <tr>
           <td align="center">Linux 🐧</td>
           <td align="center">Docker 💤</td>
-          <td align="center">Neovim 👾</td>
           <td align="center">RPi ❤️</td>
           <td align="center">Robots 🤖</td>
         </tr>
